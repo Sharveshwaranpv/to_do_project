@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LearnHub | Day planner</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body style="background-color: #dffceb;">
+    <header>
+        <div class="bar">
+            <div class="logo"><img src="img.png">LearnHub</div>
+            <div class="barbutton">
+                <button class="newbtn">+ New Checklist</button>
+                <button class="bgbtn"> Dark Mode</button>
+                <button class="profilebtn"> Sharvesh</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="single">
+            <h1>My First Checklist</h1>
+            <p class="lead">Drop your tasks here and clear your mind.</p>
+            <section>
+                <div class="line">
+                    <h2>My checklist</h2>
+                    <span class="tag" id="count">0 tasks</span>
+                </div>
+                <label for="entry">What do you need to do?</label>
+                <div class="inputs">
+                    <input id="entry" placeholder="Read the class notes" maxlength="80">
+                    <button class="primary" id="add">Add Tasks</button>
+                </div>
+                <p id="feedback" role="status"></p>
+                <ul id="tasks"></ul>
+                <button id="undo">Remove</button>
+                <p class="sub">This checklist resets when you reload.</p>
+            </section>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
